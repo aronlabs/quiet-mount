@@ -1,0 +1,5 @@
+# Local homelab deploy script & build archives (kept out of public repo)
+scripts/deploy-addon.sh
+dist/
+*.zip
+.DS_Store

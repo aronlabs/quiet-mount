@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: QuietMount
+## Notes: Silences mount movement and hoof sounds (Undead Horse, horses, and other mounts).
+## Author: Aron
+## Version: 1.0.0
+## SavedVariables: QuietMountDB
+
+SoundData.lua
+QuietMount.lua
